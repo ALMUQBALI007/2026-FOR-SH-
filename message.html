@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>رسالة إلى شيخة</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@400;700&family=Tajawal:wght@300;400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav>
+    <a href="index.html">الرئيسية</a>
+    <a href="album.html">ذكرياتنا</a>
+    <a href="message.html" class="active">كلام بسيط  لك</a>
+  </nav>
+
+  <main class="letter-page">
+
+    <!-- صورة الهلال-->
+    <svg class="art" viewBox="0 0 400 400" role="img" aria-label="وردة حمراء تحت ضوء الهلال">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#140f2e"/>
+          <stop offset="1" stop-color="#5a2a55"/>
+        </linearGradient>
+        <radialGradient id="glow">
+          <stop offset="0" stop-color="#ffe9b8" stop-opacity=".55"/>
+          <stop offset="1" stop-color="#ffe9b8" stop-opacity="0"/>
+        </radialGradient>
+        <mask id="crescent">
+          <circle cx="300" cy="90" r="38" fill="#fff"/>
+          <circle cx="284" cy="78" r="34" fill="#000"/>
+        </mask>
+      </defs>
+
+      <rect width="400" height="400" fill="url(#sky)"/>
+      <circle cx="300" cy="90" r="90" fill="url(#glow)"/>
+      <circle cx="300" cy="90" r="38" fill="#ffe9b8" mask="url(#crescent)"/>
+
+      <g class="stars" fill="#fff">
+        <circle cx="50" cy="60" r="2"/><circle cx="110" cy="35" r="1.5"/>
+        <circle cx="170" cy="85" r="2"/><circle cx="70" cy="150" r="1.5"/>
+        <circle cx="230" cy="45" r="1.5"/><circle cx="355" cy="180" r="2"/>
+        <circle cx="320" cy="240" r="1.5"/><circle cx="45" cy="250" r="2"/>
+      </g>
+
+      <path d="M0 340 Q110 295 220 335 T400 320 V400 H0Z" fill="#1b1230"/>
+
+      <path d="M200 225 C190 275 212 300 198 345" stroke="#4f8a5b" stroke-width="7" fill="none" stroke-linecap="round"/>
+      <path d="M201 285 C232 255 262 262 268 270 C248 298 218 298 201 285Z" fill="#4f8a5b"/>
+      <path d="M199 310 C170 282 140 290 134 298 C155 324 182 324 199 310Z" fill="#3f744b"/>
+
+      <g>
+        <path d="M145 175 C140 225 175 240 200 238 C228 240 262 222 255 172 C238 190 220 195 200 192 C178 195 160 188 145 175Z" fill="#c22f4e"/>
+        <path d="M150 185 C148 135 178 120 200 128 C222 118 255 135 250 185 C235 205 165 205 150 185Z" fill="#e0486a"/>
+        <path d="M170 168 C168 140 190 130 205 135 C232 140 235 168 222 180 C205 192 180 188 170 168Z" fill="#c22f4e"/>
+        <path d="M185 165 C185 148 205 142 216 152 C224 164 212 176 200 173 C190 170 192 156 205 158" fill="none" stroke="#ffb3c1" stroke-width="3" stroke-linecap="round"/>
+        <path d="M145 175 C158 215 188 215 206 205 C182 230 148 218 145 175Z" fill="#e0486a"/>
+        <path d="M255 172 C250 215 225 222 196 212 C225 208 243 196 255 172Z" fill="#f0627f"/>
+      </g>
+    </svg>
+
+    <article class="letter">
+      <p class="greet">شيخة </p>
+      <p>أكتب لك كل هذا  وأنا أعرف إن الكلام مهما كثر والله  ما يوفّي ذرة من  اللي في قلبي تجاهك .</p>
+      <p>  آسف على كل شي. آسف على كل مرة زعّلتك فيها، وعلى كل كلمة جرحتك، وكل مرة ضايقتك فيها ،وعلى كل لحظة حسّيتي فيها إنك مب مهمة. يشهد علي ربي انك إنتي أهم من كل شي عندي و أغلى ما املك .</p>
+      <p> ما أطلب منك تنسين بسرعة، ولا أستعجلك.   وأنا على وعدي ولو انتظرك العمر كله  .</p>
+      <p>اللي أحمله لك من تقدير ومحبة وشوق. أفرح لفرحك، ويضيق صدري لضيقك، وكل يوم ادعي  لك بالخير وين ما كنتي.</p>
+      <p>      لا تخليني شيخة  انتي كل ما عندي وما اريد احد غيرك  وكل هذا الي تشوفيه انا اسويه   عشانك انتي 🙇💔  .</p>
+            <p>شكراً لأنك كنتي أحلى شي في حياتي.</p>
+
+      <p class="sign">انتي جوهر نادر  ♥</p>
+    </article>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
